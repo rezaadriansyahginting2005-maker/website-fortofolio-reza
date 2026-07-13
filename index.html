@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Reza Adriansyah Ginting</title>
+    <!-- Menghubungkan ke file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER & NAVBAR -->
+    <header>
+        <div class="logo">Portofolio<span>.ME</span></div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#multimedia">Multimedia</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    </header>
+
+    <!-- HALAMAN UTAMA -->
+    <section id="home">
+        <div class="hero-text">
+            <h1>Halo, Saya Reza Adriansyah Ginting</h1>
+            <p>Saya adalah seorang Web Developer & Multimedia Enthusiast yang berfokus pada penciptaan pengalaman digital yang interaktif, kreatif, dan responsif. Selamat datang di portofolio pribadi saya.</p>
+            <a href="#projects" class="btn">Lihat Proyek Saya</a>
+        </div>
+        <div class="hero-image">
+            <!-- Ganti src ini dengan foto profil Anda -->
+            <img src="assets/reza portofolio.webp" alt="Foto Profil">
+        </div>
+    </section>
+
+    <!-- BAGIAN MULTIMEDIA (Video & Audio) -->
+    <section id="multimedia" class="reveal">
+        <h2 class="section-title">Galeri Multimedia</h2>
+        <div class="media-container">
+            <div class="media-item">
+                <h3>Video Project</h3>
+                <!-- Ganti src dengan video Anda -->
+                <video width="100%" controls>
+                    <source src="assets/video project.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung tag video.
+                </video>
+            </div>
+            <div class="media-item">
+                <h3>Pesan Audio</h3>
+                <!-- Ganti src dengan audio Anda -->
+                <audio width="100%" controls>
+                    <source src="assets/audio project.mp3" type="audio/mpeg">
+                    Browser Anda tidak mendukung tag audio.
+                </audio>
+                <p style="margin-top: 10px; color: #666;"><i>Klik play untuk mendengarkan suara dari saya.</i></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HALAMAN PROYEK -->
+    <section id="projects" class="reveal">
+        <h2 class="section-title" style="text-align:center; width:100%;">Proyek Terbaru</h2>
+        <div class="project-grid">
+            <!-- Proyek 1 -->
+            <div class="project-card">
+                <img src="assets/foto1.webp" alt="Proyek Website E-Commerce">
+                <div class="project-info">
+                    <h3>Website SIMKM</h3>
+                    <p>Membuat halaman HTML sederhana yang menampilkan gambar kegiatan masjid dalam layout grid responsif menggunakan CSS.</p>
+                </div>
+            </div>
+            <!-- Proyek 2 -->
+            <div class="project-card">
+                <img src="assets/foto2.webp" alt="Proyek Video Cinematic Roblox">
+                <div class="project-info">
+                    <h3>cinematic medan city</h3>
+                    <p>Membuat cinematic yang memperlihatkan suasana kota medan di siang hari menggunakan aplikasi video editing Capcut.</p>
+                </div>
+            </div>
+            <!-- Proyek 3 -->
+            <div class="project-card">
+                <img src="assets/foto3.webp" alt="Proyek UI/UX Design">
+                <div class="project-info">
+                    <h3>toko online berbasis website</h3>
+                    <p>membuat toko online berbasis website menggunakan html,css,& js.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULIR KONTAK -->
+    <section id="contact" class="reveal">
+        <h2 class="section-title" style="text-align:center; width:100%;">Hubungi Saya</h2>
+        <form class="contact-form" id="contactForm">
+            <div class="form-group">
+                <label for="name">Nama Lengkap</label>
+                <input type="text" id="name" name="name" placeholder="Masukkan nama anda" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Alamat Email</label>
+                <input type="email" id="email" name="email" placeholder="Masukkan email anda" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Pesan</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tulis pesan anda di sini..." required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Website Portfolio Reza Adriansyah Ginting.</p>
+    </footer>
+
+    <!-- Menghubungkan ke file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
